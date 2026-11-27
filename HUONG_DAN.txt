@@ -1,0 +1,9 @@
+WEBSITE TĨNH — ĐÀNG THỊ THANH TUYỀN
+
+1. Mở index.html bằng Chrome hoặc Microsoft Edge để xem trang chủ.
+2. Muốn sửa code: Dreamweaver > File > Open > chọn index.html, phongcach.html hoặc loinhan.html.
+3. CSS nằm trong css/style.css.
+4. Ảnh người dùng gửi được lưu ở images/anh_trang_chu.jpg.
+5. Các trang liên kết với nhau bằng thanh menu. Không cần cài máy chủ.
+6. Website chỉ dùng tên Đàng Thị Thanh Tuyền, không chứa số điện thoại, địa chỉ, email hay tài khoản mạng xã hội.
+7. Font Google Fonts tùy chọn: khi offline, trình duyệt sẽ tự dùng phông dự phòng.
